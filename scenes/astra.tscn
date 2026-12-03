@@ -453,6 +453,11 @@ position = Vector2(0, -128)
 position_smoothing_enabled = true
 script = ExtResource("10_t3h82")
 
+[node name="Inv_UI" parent="Camera2D" unique_id=1120595599 instance=ExtResource("13_t3h82")]
+offset_top = -172.0
+offset_right = 516.0
+offset_bottom = 433.0
+
 [node name="StateMachine" type="Node" parent="." unique_id=1493842196 node_paths=PackedStringArray("initial_state")]
 script = ExtResource("9_rl4ia")
 initial_state = NodePath("AstraMove")
@@ -465,12 +470,6 @@ metadata/_custom_type_script = "uid://bytmvegft2nlx"
 [node name="AstraIdle" type="Node" parent="StateMachine" unique_id=1811774783]
 script = ExtResource("11_lgyr6")
 metadata/_custom_type_script = "uid://ci4il4vb3l825"
-
-[node name="Inv_UI" parent="." unique_id=1120595599 instance=ExtResource("13_t3h82")]
-offset_left = 1377.0
-offset_top = -571.0
-offset_right = 1900.0
-offset_bottom = -195.0
 
 [node name="E" type="Node2D" parent="." unique_id=1592679584]
 visible = false
