@@ -1,8 +1,15 @@
 extends Control
 
+@onready var inv: Inv = preload("res://resources/inventory_resources/playerinv.tres")
+@onready var slots: Array = $NinePatchRect/GridContainer.get_children()
+
 var is_open = false
+func update_slots():
+	for i in range(min(inv.items.size(), slots.size())):
+		slots[i].update(inv.items[i])
 
 func _ready():
+	update_slots()
 	close()
 	
 func _process(delta):

@@ -13,6 +13,7 @@
 [ext_resource type="Script" uid="uid://ccuduwwevrkor" path="res://scripts/baseDoor.gd" id="11_70ynr"]
 [ext_resource type="PackedScene" uid="uid://b827n8duk5ktp" path="res://scenes/fade.tscn" id="12_vxkc8"]
 [ext_resource type="Script" uid="uid://bwb35sps8huk6" path="res://scripts/staticInteractable.gd" id="13_mmegb"]
+[ext_resource type="PackedScene" uid="uid://kd42foh4kj2w" path="res://scenes/Inv_UI.tscn" id="14_xhbgv"]
 
 [sub_resource type="Environment" id="Environment_80elw"]
 background_mode = 3
@@ -130,7 +131,7 @@ texture_filter = 1
 texture = ExtResource("6_mmegb")
 
 [node name="Astra" parent="Rendering" unique_id=445600270 instance=ExtResource("8_0fied")]
-position = Vector2(843, 275)
+position = Vector2(450, 64)
 
 [node name="Bush" type="Sprite2D" parent="Rendering" unique_id=985095659]
 y_sort_enabled = true
@@ -241,6 +242,21 @@ dialogueArray = PackedStringArray("It\'s hard to see in the bushes.", "You step 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Interactables/Bush/Interact" unique_id=332269808]
 position = Vector2(-843, 497)
 shape = SubResource("CircleShape2D_80elw")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1967748602]
+
+[node name="Inv_UI" parent="CanvasLayer" unique_id=1120595599 instance=ExtResource("14_xhbgv")]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -667.5
+offset_top = -465.5
+offset_right = 667.5
+offset_bottom = 465.5
+grow_horizontal = 2
+grow_vertical = 2
 
 [connection signal="body_entered" from="Interactables/Door" to="Interactables/Door" method="_on_body_entered"]
 [connection signal="body_exited" from="Interactables/Door" to="Interactables/Door" method="_on_body_exited"]

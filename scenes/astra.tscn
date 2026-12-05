@@ -13,7 +13,6 @@
 [ext_resource type="Script" uid="uid://bytmvegft2nlx" path="res://scripts/states/AstraMove.gd" id="10_mcfef"]
 [ext_resource type="Script" uid="uid://cajfw1fy20qh0" path="res://scripts/astraCamera_2d.gd" id="10_t3h82"]
 [ext_resource type="Script" uid="uid://ci4il4vb3l825" path="res://scripts/states/AstraIdle.gd" id="11_lgyr6"]
-[ext_resource type="PackedScene" uid="uid://kd42foh4kj2w" path="res://scenes/Inv_UI.tscn" id="13_t3h82"]
 [ext_resource type="Texture2D" uid="uid://c0kphue33qnja" path="res://assets/e for interact.png" id="14_eqqfr"]
 [ext_resource type="Script" uid="uid://ci078sb5t3g8s" path="res://scripts/e_for_interact.gd" id="15_5foh2"]
 
@@ -452,11 +451,6 @@ process_mode = 3
 position = Vector2(0, -128)
 position_smoothing_enabled = true
 script = ExtResource("10_t3h82")
-
-[node name="Inv_UI" parent="Camera2D" unique_id=1120595599 instance=ExtResource("13_t3h82")]
-offset_top = -172.0
-offset_right = 516.0
-offset_bottom = 433.0
 
 [node name="StateMachine" type="Node" parent="." unique_id=1493842196 node_paths=PackedStringArray("initial_state")]
 script = ExtResource("9_rl4ia")

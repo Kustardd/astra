@@ -149,6 +149,7 @@ y_sort_enabled = true
 [node name="Astra" parent="Rendering" unique_id=445600270 instance=ExtResource("1_0tsjr")]
 position = Vector2(-105, -204.99997)
 rotation = -0.005225073
+inv = null
 
 [node name="NPC 1" parent="Rendering" unique_id=1215763232 instance=ExtResource("4_xhekj")]
 y_sort_enabled = true

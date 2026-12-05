@@ -21,7 +21,6 @@ var facingUniversal: bool = true
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-
 	facingUniversal = !(facingLeft or facingRight or facingBack or facingFront)
 	interactArea.body_exited.connect(_on_body_exited)
 	interactArea.body_entered.connect(_on_body_entered)
